@@ -8,12 +8,10 @@ The user enters his login and password on the login page.
 The system checks the correctness of the entered data.
  
 If the data is correct:
-
 The user is redirected to the main test page.
 The system saves the user's session information.
  
 If the data is incorrect:
-
 The system displays an error message.
 The user can try to enter the data again.
  
@@ -24,12 +22,10 @@ The user enters his/her data such as first name, last name, email address and pa
 The system checks the correctness and uniqueness of the entered data and sends an email with a link for account registration confirmation.
  
 If the data is correct:
-
 The system creates a new user account.
 The user is redirected to the login page.
  
 If the data is incorrect:
-
 The system displays an error message.
 The user can try to enter the data again.
  
