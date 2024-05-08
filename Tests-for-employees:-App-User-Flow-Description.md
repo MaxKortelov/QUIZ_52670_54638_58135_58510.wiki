@@ -1,7 +1,3 @@
-Welcome to the QUIZ_52670_54638_58135_58510 wiki!
-
-USER FLOW
- 
 LOGIN
 
 The user enters his login and password on the login page.
