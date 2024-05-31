@@ -25,20 +25,15 @@ WYMAGANIA NIEFUNKCJONALNE
 
 Wydajność: 
 Strona powinna szybko się ładować i działać bez zakłóceń, nawet przy dużej liczbie użytkowników. 
-
 Skalowalność: 
 Strona powinna być skalowalna, aby mogła obsługiwać rosnącą liczbę użytkowników i testów. 
-
 Dostępność: 
 Strona powinna być dostępna 24/7. 
-
 Bezpieczeństwo: 
 Strona musi spełniać wszystkie wymagania bezpieczeństwa, w tym HTTPS i szyfrowanie danych. 
-
 Łatwość użytkowania: 
 Strona powinna być prosta w obsłudze i nawigacji. 
 Interfejs powinien być przejrzysty i intuicyjny. 
-
 Zgodność: 
 Strona powinna być kompatybilna z różnymi przeglądarkami i urządzeniami (komputery, tablety, smartfony). 
 
