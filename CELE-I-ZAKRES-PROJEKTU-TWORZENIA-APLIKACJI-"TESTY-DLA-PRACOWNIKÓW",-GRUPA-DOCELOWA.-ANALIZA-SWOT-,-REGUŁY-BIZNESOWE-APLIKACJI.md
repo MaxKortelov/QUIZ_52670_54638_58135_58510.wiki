@@ -41,6 +41,7 @@ Warstwa biznesowa będzie zawierać logikę biznesową aplikacji, w tym funkcj
 Warstwa danych będzie przechowywać wszystkie dane aplikacji, w tym pytania, odpowiedzi, wyniki testów i informacje o użytkownikach. 
 
 REGUŁY BIZNESOWE APLIKACJI 
+
 Użytkownicy mogą się zarejestrować lub zalogować, aby rozpocząć quiz. 
 Każde pytanie w quizie ma przypisaną kategorię. 
 Użytkownicy mogą wybierać quizy według kategorii. 
